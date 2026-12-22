@@ -10,7 +10,7 @@ insider: ""
 authors:
   - name: Alessandro Favero
     affiliations:
-      name: Cambridge Physic-AI, UK
+      name: Cambridge Physic-AI (UK)
 ---
 
 **Abstract:**
